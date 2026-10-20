@@ -7,3 +7,4 @@ pure/
 Brewfile.lock.json
 ghostty/themes/
 bin/blade-formatter
+/amp/settings.json

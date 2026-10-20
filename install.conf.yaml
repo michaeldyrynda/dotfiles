@@ -13,7 +13,6 @@
     - ~/.codex
     - ~/.composer
     - ~/.config
-    - ~/.config/amp
     - ~/.config/gh-dash
     - ~/.config/hunk
     - ~/.config/rex
@@ -31,7 +30,6 @@
     ~/.codex/hooks.json: codex/hooks.json
     ~/.composer/composer.json: composer/composer.json
     ~/.config/aerospace: aerospace
-    ~/.config/amp/settings.json: amp/settings.json
     ~/.config/bat.conf: bat.conf
     ~/.config/gh-dash/config.yml:
       force: true
