@@ -75,6 +75,10 @@ action = "float"
 bundle_id = "com.apple.Notes"
 action = "float"
 
+[[rules]]
+bundle_id = "com.moonlight-stream.Moonlight"
+action = "float"
+
 # Space M (Mail). AeroSpace also floated it; a rule can't both route and float.
 [[rules]]
 bundle_id = "com.apple.mail"
