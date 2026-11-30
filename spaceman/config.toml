@@ -9,10 +9,8 @@ mouse_follows_focus = "window"
 
 [settings.gaps]
 inner = 20
-top = 20
+outer = 20
 bottom = 60
-left = 20
-right = 20
 
 # Built-in shortcuts already match the AeroSpace bindings for:
 #   alt+h/j/k/l focus, alt+shift+h/j/k/l move, alt+/ layout, alt+shift+f fullscreen,
@@ -61,10 +59,6 @@ action = "float"
 
 [[rules]]
 bundle_id = "com.apple.finder"
-action = "float"
-
-[[rules]]
-bundle_id = "com.1password.1password"
 action = "float"
 
 [[rules]]
